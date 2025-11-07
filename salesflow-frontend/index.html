@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SalesFlow Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>SalesFlow Dashboard</h1>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <div class="form-widget">
+        <h2 id="form-title">Registrar Nueva Venta</h2>
+        <form id="form-venta">
+          <input type="hidden" id="venta-id">
+          
+          <div class="form-group">
+            <label for="cliente">Cliente:</label>
+            <input type="text" id="cliente" required>
+          </div>
+          <div class="form-group">
+            <label for="producto">Producto:</label>
+            <input type="text" id="producto" required>
+          </div>
+          <div class="form-group">
+            <label for="total">Total (USD):</label>
+            <input type="number" id="total" step="0.01" required>
+          </div>
+          <button type="submit" id="btn-submit">Registrar Venta</button>
+          <button type="button" id="btn-cancelar" class="btn-secondary hidden">Cancelar Edición</button>
+        </form>
+      </div>
+
+      <div class="form-widget">
+        <h2>Reportes y Filtros</h2>
+        <form id="form-filtros">
+          <div class="form-group">
+            <label for="filtro-cliente">Cliente:</label>
+            <input type="text" id="filtro-cliente">
+          </div>
+          <div class="form-group">
+            <label for="filtro-producto">Producto:</label>
+            <input type="text" id="filtro-producto">
+          </div>
+          <div class="form-group">
+            <label for="filtro-minTotal">Total Mínimo:</label>
+            <input type="number" id="filtro-minTotal" step="0.01">
+          </div>
+          <button type="submit">Generar Reporte</button>
+          <button type="button" id="btn-limpiar-filtros" class="btn-secondary">Limpiar Filtros</button>
+        </form>
+      </div>
+    </aside>
+
+    <main class="content">
+      <h2>Registro de Ventas</h2>
+      <div id="cargando" class="hidden">Cargando datos...</div>
+      <table id="tabla-ventas">
+        <thead>
+          <tr>
+            <th>Cliente</th>
+            <th>Producto</th>
+            <th>Total</th>
+            <th>Fecha</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="ventas-tbody">
+          </tbody>
+      </table>
+      <p id="sin-ventas" class="hidden">No se encontraron ventas.</p>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
