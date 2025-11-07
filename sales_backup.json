@@ -1,0 +1,34 @@
+[{
+  "_id": {
+    "$oid": "690d35ad4f3ea271b3edd9af"
+  },
+  "cliente": "Ana Torres",
+  "producto": "Laptop Modelo X",
+  "total": 1500,
+  "fecha": {
+    "$date": "2025-11-06T23:56:29.504Z"
+  },
+  "createdAt": {
+    "$date": "2025-11-06T23:56:29.507Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-06T23:56:29.507Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "690d35b44f3ea271b3edd9b1"
+  },
+  "cliente": "Carlos Ruiz",
+  "producto": "Teclado Mecánico",
+  "total": 2300,
+  "fecha": {
+    "$date": "2025-11-06T23:56:36.122Z"
+  },
+  "createdAt": {
+    "$date": "2025-11-06T23:56:36.122Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-07T00:10:05.632Z"
+  }
+}]
